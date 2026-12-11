@@ -1,4 +1,4 @@
-package com.fueltrack.supply.platform.u202311464.shared.interfaces.rest.transform;
+package com.fueltrack.supply.platform.u202311464.shared.interfaces.rest;
 
 import com.acme.center.platform.shared.application.result.ApplicationError;
 import com.acme.center.platform.shared.interfaces.rest.transform.ProblemDetailFromApplicationErrorAssembler;
@@ -11,7 +11,6 @@ import org.springframework.web.bind.MethodArgumentNotValidException;
 import org.springframework.web.bind.annotation.ExceptionHandler;
 import org.springframework.web.bind.annotation.RestControllerAdvice;
 
-import java.net.URI;
 import java.text.MessageFormat;
 import java.util.Map;
 import java.util.MissingResourceException;
